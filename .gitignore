@@ -1,0 +1,9 @@
+# Môi trường ảo & file bí mật (TUYỆT ĐỐI không đẩy lên GitHub)
+.venv/
+.env
+
+# File tạm của Python & hệ điều hành
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
